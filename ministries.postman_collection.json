@@ -1,0 +1,13 @@
+{
+  "info": { "name": "Ministry Service", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json" },
+  "variable": [{ "key": "base", "value": "http://localhost:5001/api/ministries" }],
+  "item": [
+    { "name": "List (tenant 002)", "request": { "method": "GET", "url": "{{base}}?tenantId=002" } },
+    { "name": "Get one", "request": { "method": "GET", "url": "{{base}}/43b64063-29fd-43df-906b-cee1934d3ccc" } },
+    { "name": "Create", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "url": "{{base}}",
+      "body": { "mode": "raw", "raw": "{\"ministry_name\":\"Ministry of Health\",\"status\":0,\"tenantId\":\"mohfw\"}" } } },
+    { "name": "Update", "request": { "method": "PUT", "header": [{ "key": "Content-Type", "value": "application/json" }], "url": "{{base}}/43b64063-29fd-43df-906b-cee1934d3ccc",
+      "body": { "mode": "raw", "raw": "{\"status\":0}" } } },
+    { "name": "Delete", "request": { "method": "DELETE", "url": "{{base}}/43b64063-29fd-43df-906b-cee1934d3ccc" } }
+  ]
+}

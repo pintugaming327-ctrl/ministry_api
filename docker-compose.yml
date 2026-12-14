@@ -1,0 +1,18 @@
+services:
+  mongo:
+    image: mongo:7
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+  ministry-service:
+    build: .
+    ports:
+      - "5001:5001"
+    environment:
+      PORT: 5001
+      MONGO_URI: mongodb://mongo:27017/ministry_db
+    depends_on:
+      - mongo
+volumes:
+  mongo_data:

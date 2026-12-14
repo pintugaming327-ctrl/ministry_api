@@ -1,0 +1,8 @@
+[
+  { "id": "a1f0c6de-1b2a-4c11-8a01-000000000001", "ministry_name": "Ministry of Electronics and Information Technology", "status": 0, "tenantId": "nic" },
+  { "id": "a1f0c6de-1b2a-4c11-8a01-000000000002", "ministry_name": "Ministry of Home Affairs", "status": 0, "tenantId": "nic" },
+  { "id": "a1f0c6de-1b2a-4c11-8a01-000000000003", "ministry_name": "Ministry of Finance", "status": 0, "tenantId": "nic" },
+  { "id": "69229eb0-a057-4a86-9003-f3e5b2dc98c3", "ministry_name": "dceqfg", "status": 0, "tenantId": "002" },
+  { "id": "43b64063-29fd-43df-906b-cee1934d3ccc", "ministry_name": "htrgfvb", "status": 1, "tenantId": "002" },
+  { "id": "60b9821d-f3f8-48ca-b29d-8d07d5875066", "ministry_name": "Courtney Conley", "status": 0, "tenantId": "001" }
+]
